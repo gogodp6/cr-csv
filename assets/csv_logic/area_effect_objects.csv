@@ -22,3 +22,6 @@
 "GoblinDrillDamage","Common",1,,,,2000,,,,,,,1000,,,,,,,32,,-76,,,,,,,,"TRUE",,,,,,,,,,,,,,,,,,"TRUE","FALSE",,,,,,,,,,,,,,,,
 "RageDamage","Epic",1,,,"TRUE",3000,,,,,,,,,,,,,,112,,-75,,,,,,,,"TRUE",,,,,,,,,,,,,,,,,,"TRUE","TRUE",,,,,,,,,,,,,,,,
 "BarbarianRageDamage","Legendary",1,,,"TRUE",3000,,,,,,,,,,,,,,160,,-70,,,,,,,,"TRUE",,,,,,,,,,,,,,,,,,"TRUE","TRUE",,,,,,,,,,,,,,,,
+"GoblinCurse","Epic",6000,,,,3000,,,"Spell_poison_loop","Spell_poison_effect","Spell_poison_ground",,,,,,1000,,,22,,-71,,,,,,,,"TRUE",,,,,,,,,,,,,,,,,,"TRUE","TRUE",,,,,,,,,,,,,,,,
+"Vines","Epic",2000,,,,2500,,,"Spell_poison_loop","Spell_poison_effect","Spell_poison_ground",,,,,3,1000,,,96,,-75,"TRUE","Freeze",2000,,,,1,"TRUE",,,,,,,,,,,,,,,,,,"TRUE","TRUE",,,,,,,,,,,,,,,,
+"Void","Epic",4000,,,,2500,,,"Spell_poison_loop","Spell_poison_effect","Spell_poison_ground",,,,,,1333,,,435,,-86,,,,,,,,"TRUE",,,,,,,,,,,,,,,,,,"TRUE","TRUE",,,,,,,,,,,,,,,,
