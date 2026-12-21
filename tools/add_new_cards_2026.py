@@ -121,20 +121,23 @@ NEW = [
     ("spells_characters", "RuneGiant", "Giant",
      {"Rarity": "Epic", "ManaCost": 4, "SummonCharacter": "RuneGiant", "TID": "", "TID_INFO": ""}, "Rune_Giant", ""),
 
-    # ---------------- Spirit Empress (Legendary, 6 air form / 3 ground form)
+    # ---------------- Spirit Empress (Legendary): 6-elixir air form and 3-elixir ground form
     ("projectiles", "SpiritEmpressProjectile", "MusketeerProjectile",
      {"Rarity": "Legendary", "Damage": L(320)}, "Spirit_Empress", ""),
     ("characters", "SpiritEmpressAir", "MegaMinion",
      {"Rarity": "Legendary", "Hitpoints": L(1121), "HitSpeed": 1400, "LoadTime": 800, "Speed": 60, "Range": 5000,
       "Projectile": "SpiritEmpressProjectile", "AttacksGround": "true", "AttacksAir": "true", "TID": ""},
-     "Spirit_Empress", "Played when you have 6+ elixir. The wiki page is inconsistent (hp_11 1798 vs table 1121); the table's 1121 and 320 damage (309 +4% on 8 Sep 2026) are used. Check in game."),
+     "Spirit_Empress", "6-elixir flying form, ranged, hits air and ground, first hit 0.6 s. Hitpoints 1121 = 1192 (after the 1 Sep 2025 -10%) -1% (2 Mar 2026) -5% (4 May 2026); matches the wiki table. Damage 320 = 309 +4% (8 Sep 2026)."),
     ("characters", "SpiritEmpressGround", "Knight",
-     {"Rarity": "Legendary", "Hitpoints": L(1121), "Damage": L(320), "HitSpeed": 1200, "LoadTime": 900,
-      "Speed": 90, "Range": 1200, "TID": ""},
-     "Spirit_Empress", "Played when you have under 6 elixir (costs 3). Hitpoints: see the air form note."),
+     {"Rarity": "Legendary", "Hitpoints": L(1125), "Damage": L(320), "HitSpeed": 1200, "LoadTime": 900,
+      "Speed": 90, "Range": 1200, "AttacksAir": "", "TID": ""},
+     "Spirit_Empress", "3-elixir ground form, melee, hits ground only, fast, first hit 0.3 s. Hitpoints estimated: 1134 (LDPlayer, Sep 2025) +10% (3 Nov 2025) -7% (2 Mar 2026) -3% (4 May 2026) = about 1125. Check in game."),
     ("spells_characters", "SpiritEmpress", "MegaMinion",
      {"Rarity": "Legendary", "ManaCost": 6, "SummonCharacter": "SpiritEmpressAir", "TID": "", "TID_INFO": ""},
-     "Spirit_Empress", "Cost 6 = air form; with under 6 elixir the card costs 3 and plays SpiritEmpressGround."),
+     "Spirit_Empress", "One card in the game: it costs 6 and plays the air form when you have 6+ elixir, otherwise it costs 3 and plays the ground form. Stored as two card rows: this one is the 6-elixir form."),
+    ("spells_characters", "SpiritEmpressGround", "Knight",
+     {"Rarity": "Legendary", "ManaCost": 3, "SummonCharacter": "SpiritEmpressGround", "TID": "", "TID_INFO": ""},
+     "Spirit_Empress", "The 3-elixir form of the same card (used when you have under 6 elixir). Not a separate card in a deck."),
 
     # ---------------- Suspicious Bush (Rare, 2)
     ("characters", "BushGoblin", "Goblin",
