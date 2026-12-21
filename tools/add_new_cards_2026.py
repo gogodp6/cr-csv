@@ -134,10 +134,10 @@ NEW = [
      "Spirit_Empress", "3-elixir ground form, melee, hits ground only, fast, first hit 0.3 s. Hitpoints estimated: 1134 (LDPlayer, Sep 2025) +10% (3 Nov 2025) -7% (2 Mar 2026) -3% (4 May 2026) = about 1125. Check in game."),
     ("spells_characters", "SpiritEmpress", "MegaMinion",
      {"Rarity": "Legendary", "ManaCost": 6, "SummonCharacter": "SpiritEmpressAir", "TID": "", "TID_INFO": ""},
-     "Spirit_Empress", "One card in the game: it costs 6 and plays the air form when you have 6+ elixir, otherwise it costs 3 and plays the ground form. Stored as two card rows: this one is the 6-elixir form."),
+     "Spirit_Empress", "One card in the game, and the form is not your choice: with 6+ elixir it always costs 6 and plays the air form (you cannot play the ground form then); with under 6 elixir it costs 3 and plays the ground form. Stored as two card rows: this one is the 6-elixir form."),
     ("spells_characters", "SpiritEmpressGround", "Knight",
      {"Rarity": "Legendary", "ManaCost": 3, "SummonCharacter": "SpiritEmpressGround", "TID": "", "TID_INFO": ""},
-     "Spirit_Empress", "The 3-elixir form of the same card (used when you have under 6 elixir). Not a separate card in a deck."),
+     "Spirit_Empress", "The 3-elixir form of the same card: only playable when you have under 6 elixir. Not a separate card in a deck."),
 
     # ---------------- Suspicious Bush (Rare, 2)
     ("characters", "BushGoblin", "Goblin",
